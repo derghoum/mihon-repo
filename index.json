@@ -1,0 +1,18 @@
+[
+  {
+    "name": "waveteamy",
+    "pkg": "ar.waveteamy",
+    "lang": "ar",
+    "code": 1,
+    "version": "1.0.0",
+    "nsfw": 0,
+    "hasUpdate": false,
+    "sources": [
+      {
+        "id": "waveteamy",
+        "name": "WaveTeamy",
+        "baseUrl": "https://waveteamy.com/"
+      }
+    ]
+  }
+]
